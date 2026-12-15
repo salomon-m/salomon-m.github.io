@@ -1,0 +1,362 @@
+@page {
+  size: A4;
+  margin: 0;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: #0a0a0a;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue",
+    Helvetica, Arial, sans-serif;
+  font-size: 8.7pt;
+  line-height: 1.45;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  width: 210mm;
+  min-height: 297mm;
+  padding: 11mm 15mm 8mm;
+}
+
+/* Header */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 3mm;
+  border-bottom: 0.5pt solid #e6e6e6;
+  color: #8a8a8a;
+  font-size: 8pt;
+}
+
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 2mm;
+  color: #0a0a0a;
+  font-size: 9pt;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+.mark {
+  width: 2.2mm;
+  height: 2.2mm;
+  background: #0a0a0a;
+}
+
+.doc-type {
+  letter-spacing: 0.01em;
+}
+
+.identity {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10mm;
+  padding: 4.4mm 0 3.3mm;
+}
+
+.identity-main {
+  min-width: 0;
+}
+
+.identity h1 {
+  margin: 0 0 1.5mm;
+  font-size: 28pt;
+  font-weight: 620;
+  line-height: 1;
+  letter-spacing: -0.055em;
+}
+
+.role {
+  margin: 0;
+  color: #666666;
+  font-size: 10.5pt;
+  line-height: 1.5;
+}
+
+.contact {
+  list-style: none;
+  display: grid;
+  gap: 1.2mm;
+  margin: 0 0 0.5mm;
+  padding: 0;
+  font-size: 8.2pt;
+}
+
+.contact li {
+  display: block;
+}
+
+.contact a {
+  display: grid;
+  grid-template-columns: 3.2mm minmax(0, 1fr);
+  align-items: center;
+  column-gap: 2.2mm;
+  color: #666666;
+}
+
+.contact svg {
+  width: 3.2mm;
+  height: 3.2mm;
+  justify-self: center;
+  color: #999999;
+}
+
+.contact .icon-fill {
+  width: 3mm;
+  height: 3mm;
+}
+
+.contact a:hover {
+  color: #0a0a0a;
+}
+
+.contact a:hover svg {
+  color: #0a0a0a;
+}
+
+/* Sections */
+.section {
+  margin-top: 2.4mm;
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 5mm;
+  padding-bottom: 1.1mm;
+  border-bottom: 0.5pt solid #d8d8d8;
+}
+
+.section h2 {
+  margin: 0;
+  font-size: 10.5pt;
+  font-weight: 650;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+}
+
+.section-note {
+  color: #8a8a8a;
+  font-size: 8pt;
+}
+
+.summary {
+  max-width: 180mm;
+  margin: 3mm 0 0;
+  color: #4a4a4a;
+  font-size: 9pt;
+  line-height: 1.55;
+}
+
+/* Experience */
+.roles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6mm;
+  margin-top: 1.6mm;
+}
+
+.role-item {
+  display: block;
+  padding-top: 2.1mm;
+  border-top: 0.5pt solid #d8d8d8;
+}
+
+.role-item h3 {
+  margin: 0;
+  font-size: 9.5pt;
+  font-weight: 650;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+}
+
+.role-item .dates {
+  display: block;
+  margin-top: 0.7mm;
+  color: #8a8a8a;
+  font-size: 7.6pt;
+  font-variant-numeric: tabular-nums;
+}
+
+.role-item p {
+  margin: 1.2mm 0 0;
+  color: #666666;
+  font-size: 7.9pt;
+  line-height: 1.45;
+}
+
+/* Project grid */
+.work-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2.2mm;
+  margin-top: 2.0mm;
+}
+
+.work-card {
+  border: 0.5pt solid #e2e2e2;
+  border-radius: 1.6mm;
+  padding: 2.7mm;
+}
+
+.work-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 3mm;
+  margin-bottom: 2mm;
+  color: #8a8a8a;
+  font-size: 7.4pt;
+}
+
+.work-top span:last-child {
+  text-align: right;
+}
+
+.work-card h3 {
+  margin: 0 0 1.6mm;
+  font-size: 9.5pt;
+  font-weight: 650;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+}
+
+.work-card p {
+  margin: 0;
+  color: #666666;
+  font-size: 7.9pt;
+  line-height: 1.45;
+}
+
+.work-card .result {
+  margin-top: 1.65mm;
+  color: #242424;
+}
+
+.work-card .facts {
+  margin-top: 2.0mm;
+  color: #9a9a9a;
+  font-size: 7.2pt;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Featured platform */
+.work-featured {
+  grid-column: 1 / -1;
+  padding: 1.6mm 2.9mm;
+}
+
+.work-feature-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 3mm;
+  color: #8a8a8a;
+  font-size: 7.3pt;
+}
+
+.work-tag {
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.work-link {
+  color: #666666;
+  white-space: nowrap;
+}
+
+.work-link,
+a.work-link {
+  text-decoration: underline;
+  text-underline-offset: 1px;
+}
+
+.work-featured h3 {
+  margin: 1.1mm 0 0.6mm;
+  font-size: 10pt;
+  font-weight: 650;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+}
+
+.work-featured p {
+  margin: 0;
+  color: #666666;
+  font-size: 7.9pt;
+  line-height: 1.45;
+}
+
+/* Skills */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6mm;
+  margin-top: 2.5mm;
+}
+
+.skill h3 {
+  margin: 0 0 1.5mm;
+  font-size: 8.8pt;
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.skill p {
+  margin: 0;
+  color: #666666;
+  font-size: 7.9pt;
+  line-height: 1.5;
+}
+
+@media print {
+  .page {
+    break-after: avoid;
+  }
+}
+
+/* Education */
+.edu-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-start;
+  gap: 4mm;
+  padding-top: 2.1mm;
+}
+
+.edu-row h3 {
+  margin: 0;
+  font-size: 9.5pt;
+  font-weight: 650;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+}
+
+.edu-row p {
+  margin: 0;
+  color: #666666;
+  font-size: 7.9pt;
+}
